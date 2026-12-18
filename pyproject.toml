@@ -1,0 +1,5 @@
+[project]
+name = "pivotdraft-lab"
+version = "0.1.0"
+description = "Simulation of PivotDraft: preview-and-redraft beyond the first tree in speculative decoding (arXiv:2612.18073)"
+requires-python = ">=3.9"
